@@ -1,0 +1,27 @@
+{
+    "agency": "TravelGo",
+    "source": "Self-created dataset for a fictional travel agency.",
+    "faq": {
+        "booking": {
+            "question": "How can I book a trip?",
+            "answer": "You can book a trip by contacting our travel agency."
+        },
+        "cancellation": {
+            "question": "Can I cancel my booking?",
+            "answer": "You can cancel your booking by contacting our support team."
+        },
+        "payment": {
+            "question": "What payment methods do you accept?",
+            "answer": "We accept credit cards and bank transfers."
+        },
+        "insurance": {
+            "question": "Is travel insurance included?",
+            "answer": "Travel insurance is available as an additional service."
+        },
+        "baggage": {
+            "question": "What is the baggage allowance?",
+            "answer": "Baggage allowance depends on your airline and ticket type."
+        }
+    },
+    "fallback": "I'm sorry, I don't have information about that. Please contact our support team."
+}

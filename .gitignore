@@ -1,0 +1,12 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.streamlit/secrets.toml
+~$*.xlsx
+FAQ_Benchmark_EN.xlsx
+FAQ_Benchmark_EN(1).xlsx
+
